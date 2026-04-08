@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-04-07T03:05:21.321697",
+  "request": {
+    "endpoint": "ats_score_file_view",
+    "resume_filename": "RESUME_DIVYA.pdf",
+    "resume_text_length": 3735,
+    "jobDescription_length": 3949,
+    "jobDescription": "Job description\r\n\r\nCompany and benefits\r\nJob number\r\n200013369\r\nDate posted\r\nApr 02, 2026\r\nWork site\r\nFully on-site\r\nTravel\r\nLess than 25%\r\nProfession\r\nResearch, Applied, & Data Sciences\r\nDiscipline\r\nResearch Sciences\r\nRole type\r\nIndividual Contributor\r\nEmployment type\r\nInternship\r\nOverview\r\nCome build community, explore your passions and do your best work at Microsoft with thousands of University interns from every corner of the world.\u202fThis opportunity will allow you to bring your aspirations, talent, potential\u2014and excitement for the journey ahead.\u202f\r\n\r\nMicrosoft works with the world\u2019s best researchers, moving with the current of technology as it rapidly evolves. Together we share the motivation to seek innovative solutions to the world\u2019s toughest challenges and improve the lives of people everywhere. \r\n\r\nMicrosoft provides a nurturing environment to support passionate researchers and engineers in AI technology innovation. We are seeking candidates excelling in deep thinking research aspects and fast-paced entrepreneurial execution. The ideal candidates should have the ability to work with researchers and product team colleagues at Microsoft to push forward research agendas, being a team player in a collaborative and supportive environment with outstanding programming skills. \r\n\r\nWe are seeking candidates with research skills and technical backgrounds. Applicants should demonstrate depth of knowledge in Natural Language Understanding, Computer Vision, Machine Learning, Algorithmic Foundations of Optimization, Data Mining or Machine Intelligence (Artificial Intelligence) as well as strong academia experience in data processing, experimentation, and modeling. \r\n\r\nAt Microsoft, Interns work on real-world projects in collaboration with teams across the world, while having fun along the way. You\u2019ll be empowered to build community, explore your passions and achieve your goals. This is your chance to bring your solutions and ideas to life while working on cutting-edge technology. \r\n\r\n\r\n\r\nResponsibilities\r\nMicrosoft\u2019s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond. \r\n\r\nAnalyze and improve performance of advanced algorithms on large-scale datasets and cutting-edge research in machine intelligence and machine learning applications. \r\nImplement prototypes of scalable systems in AI applications. \r\nCollaborate closely with team members on developing systems from prototyping to production level. \r\nDevelop solutions for real world, large-scale problems. \r\nMSR India conducts research in a wide range of areas and Internships are available in all of them. While the internships are offered year round, a majority of them begin in the summer. In the application process, we will try to find the opportunity that best aligns with your interests. During the internship, students are paired with mentors and expected to collaborate with other interns and researchers, present findings, and contribute to the vibrant life of the community. All internships are paid and we will help with visa applications where needed.\r\n\r\n\r\n\r\nQualifications\r\nRequired/Minimum Qualifications\r\n\r\n Bachelor's Degree (complete or in progress) in relevant field \r\n OR Master's Degree in relevant field\r\n OR equivalent experience.\r\nAdditional or Preferred Qualifications\r\n\r\nMaster's Degree or PhD in relevant field OR equivalent experience.\r\nExperience publishing academic papers as a lead author or essential contributor.\r\nExperience participating in a top conference in relevant research domain.\r\n\r\nThis position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled."
+  },
+  "response": {
+    "score": 84,
+    "max_score": 100,
+    "type": "resume_and_job_description",
+    "keywords_matched": 44,
+    "match_percentage": 3,
+    "message": "ATS score based on resume content analysis and keyword matching.",
+    "resume_phrases_count": 886,
+    "total_jd_phrases": 1348,
+    "matched_keywords": [
+      "machine learning",
+      "algorithms",
+      "programming"
+    ]
+  }
+}
